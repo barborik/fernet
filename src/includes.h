@@ -4,5 +4,6 @@
 #include <stdint.h>
 
 #include "fltp.h"
+#include "pcm.h"
 
 #endif

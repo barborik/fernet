@@ -19,6 +19,8 @@
 
 #include "includes.h"
 
+#define MAX_FRAME_SIZE 300
+
 typedef struct
 {
     uint8_t seq;
@@ -41,7 +43,7 @@ typedef enum
     F_NACK  = 0x54,
 } ControlFlag;
 
-void fltp_Serialize(FFrame *frame, void *serialized, int *len);
-void fltp_Deserialize(FFrame *frame, void *serialized, int len);
+int fltp_Serialize(FFrame *frame, int fd);
+int fltp_Deserialize(FFrame *frame, int fd);
 
 #endif
